@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentin Parent — Systèmes, Réseaux &amp; Cybersécurité</title>
+  <meta name="description" content="Portfolio de Valentin Parent (FocheFR), étudiant en Bachelor Administrateur Systèmes, Réseaux et Cybersécurité à l'ÉSN 81 (Castres). Recherche alternance ou stage de 5 semaines en Occitanie.">
+  <meta name="author" content="Valentin Parent">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231E4E79'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='%23F7F6F2'%3EVP%3C/text%3E%3C/svg%3E">
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('vp-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {
+        /* localStorage indisponible : thème clair conservé par défaut */
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Valentin Parent — Retour en haut de page">
+        <span class="brand-name">Valentin Parent</span>
+        <span class="brand-handle">/ FocheFR</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <a href="#experiences">Expériences</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-pressed="false"
+          aria-label="Activer le thème sombre"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-toggle-label">Sombre</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6l-12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Hero asymétrique -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            <span class="kicker-item">Castres (81) &amp; Occitanie</span>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span class="kicker-item">Permis B</span>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span class="kicker-item">Alternance ou stage 5&nbsp;semaines</span>
+          </p>
+
+          <h1 id="hero-title">Valentin Parent</h1>
+          <p class="hero-role">Étudiant Bachelor ASRC — Systèmes, Réseaux &amp; Cybersécurité</p>
+
+          <p class="hero-lead">
+            Diplômé d'un BTS CIEL (option Informatique et Réseaux) et en Bachelor Administrateur Systèmes, Réseaux et Cybersécurité à l'ÉSN 81 de Castres, j'interviens sur l'administration Linux, la virtualisation Proxmox, le réseau terrain et la supervision d'infrastructures. Je recherche en priorité une <strong>alternance d'un an</strong> — ou un <strong>stage non rémunéré de 5 semaines</strong> en complément de mon stage déjà validé — en Occitanie.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/CV-Valentin-Parent.pdf" download="CV-Valentin-Parent.pdf">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"></path>
+              </svg>
+              Télécharger le CV (PDF)
+            </a>
+            <a class="btn btn-secondary" href="#contact">Me contacter</a>
+          </div>
+
+          <ul class="hero-links" aria-label="Liens professionnels">
+            <li>
+              <a href="https://github.com/FocheFR" target="_blank" rel="noopener noreferrer">
+                GitHub (FocheFR)
+                <span class="arrow-ext" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/valentin-parent-it/" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+                <span class="arrow-ext" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:valentinparent.pro@orange.fr">valentinparent.pro@orange.fr</a>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-aside" aria-label="Portrait et repères clés">
+          <figure class="portrait-frame">
+            <img
+              src="assets/maphoto.png"
+              alt="Portrait de Valentin Parent"
+              width="640"
+              height="672"
+              decoding="async"
+            >
+          </figure>
+
+          <dl class="fact-sheet">
+            <div class="fact-row">
+              <dt>Formation</dt>
+              <dd>Bachelor / Titre RNCP ASRC — ÉSN 81 (Castres)</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Objectif</dt>
+              <dd>Alternance 1&nbsp;an ou stage 5&nbsp;sem. (visée&nbsp;Bac+5)</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Mobilité</dt>
+              <dd>Castres, Albi, Toulouse, Perpignan, Prades</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01. Expériences professionnelles -->
+    <section class="section" id="experiences" aria-labelledby="experiences-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index" aria-hidden="true">01</span>
+          <h2 id="experiences-title">Expériences professionnelles</h2>
+        </header>
+
+        <div class="timeline-list">
+          <article class="exp-entry">
+            <div class="exp-meta">
+              <p class="exp-date">26 mai – 4 juil. 2025</p>
+              <p class="exp-duration">1 mois et 9 jours</p>
+              <p class="exp-place">Perpignan (66)</p>
+            </div>
+
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Stage DSI — Centre Hospitalier de Perpignan</h3>
+                <span class="meta-tag">BTS CIEL · 1re année</span>
+              </div>
+              <p class="exp-context">
+                Immersion au pôle informatique (DSI) de l'hôpital, au contact des équipes téléphonie/support (N1/N2) et infrastructure/VDI.
+              </p>
+
+              <div class="exp-pillars">
+                <div class="exp-pillar">
+                  <h4>Infrastructure virtuelle &amp; supervision (4 VMs Linux)</h4>
+                  <p>
+                    Déploiement sur <strong>Proxmox</strong> de 4 machines virtuelles (<strong>Ubuntu Server 22.04 LTS et 24.04.2 LTS</strong>), administrées à distance en SSH via mRemoteNG :
+                  </p>
+                  <ul class="detail-list">
+                    <li><strong>OpenProject</strong> : déploiement et configuration d'un outil de suivi de tâches et projets.</li>
+                    <li><strong>Prometheus + Node Exporter</strong> (sur les 4 VMs) : collecte centralisée des métriques système (CPU, RAM, disque, réseau).</li>
+                    <li><strong>Grafana</strong> : connexion à Prometheus, tableaux de bord temps réel (<em>Node Exporter Full</em>) et validation sous charge avec <code>stress</code> et tests de bande passante <code>iperf3</code>.</li>
+                    <li><strong>CISO Assistant</strong> : déploiement sous <strong>Docker / Docker Compose</strong> (frontend, backend, MongoDB) pour la gouvernance et la conformité cybersécurité, avec sous-domaine DNS interne <code>ciso.ch-perpignan.fr</code> et supervision dans Grafana.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-pillar">
+                  <h4>Réseau physique &amp; diagnostic terrain</h4>
+                  <ul class="detail-list">
+                    <li>Test et recensement de prises RJ45, identification de switches (<strong>Huawei S5720</strong>), de ports et de <strong>VLANs</strong> avec un testeur réseau <strong>NetAlly LinkRunner AT 2000</strong>.</li>
+                    <li>Réparation de prises murales, remplacement de noyaux RJ45 endommagés et recâblage selon la norme <strong>T568B</strong> ; tirage de câbles Ethernet (murs et faux plafonds) et raccordement en baies de brassage.</li>
+                    <li>Intervention sur incident critique suite à une fuite d'eau dans un local technique : remplacement de switches endommagés, rebrassage et reconfiguration des VLANs pour rétablir le réseau.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-pillar">
+                  <h4>Téléphonie IP/DECT &amp; support utilisateurs</h4>
+                  <ul class="detail-list">
+                    <li>Mise en service, paramétrage et dépannage de combinés sans fil <strong>DECT</strong>, postes <strong>IP</strong> et postes analogiques (<strong>Alcatel-Lucent</strong>, gestion via <strong>OmniVista</strong> et serveur <strong>OXE</strong>).</li>
+                    <li>Support terrain, remplacement de matériel informatique et assistance utilisateurs (notamment sur l'accès web imagerie).</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p class="exp-note">
+                <strong>Évaluation tutrice :</strong> appréciation très positive, notée <code>++</code> en gestion de projet et en réalisation.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-entry exp-entry--compact">
+            <div class="exp-meta">
+              <p class="exp-date">Mars – Mai</p>
+              <p class="exp-duration">8 semaines</p>
+              <p class="exp-place">Prades / Perpignan</p>
+            </div>
+
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Stage en informatique — Point Net Informatique</h3>
+                <span class="meta-tag">Stage validé</span>
+              </div>
+              <p class="exp-context">
+                Stage de 8&nbsp;semaines en informatique déjà validé sur le secteur Prades / Perpignan.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-entry exp-entry--compact">
+            <div class="exp-meta">
+              <p class="exp-date">Étés 2024 &amp; 2025</p>
+              <p class="exp-duration">2 saisons</p>
+              <p class="exp-place">Eus (66)</p>
+            </div>
+
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Job étudiant saisonnier — Restaurant Le Moot</h3>
+              </div>
+              <p class="exp-context">
+                Travail saisonnier en restauration durant deux étés consécutifs : rythme soutenu, polyvalence, relation client et travail d'équipe.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Projets techniques & Engagement -->
+    <section class="section" id="projets" aria-labelledby="projets-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index" aria-hidden="true">02</span>
+          <h2 id="projets-title">Projets techniques</h2>
+        </header>
+
+        <!-- Niveau 1 : 2 études de cas majeures -->
+        <div class="featured-projects">
+          <article class="featured-project">
+            <div class="project-top">
+              <span class="project-kicker">2026 · Projet de fin d'études BTS CIEL</span>
+              <a class="repo-link" href="https://github.com/FocheFR/Locker" target="_blank" rel="noopener noreferrer">
+                FocheFR/Locker <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <h3>« MonCasier / Locker » — Casier connecté automatisé</h3>
+            <p>
+              Conception et réalisation en équipe d'un système de casier connecté complet mêlant électronique embarquée et programmation orientée objet.
+            </p>
+            <ul class="detail-list">
+              <li>Architecture logicielle modulaire en <strong>C++ POO</strong>, modélisation SysML et documentation technique.</li>
+              <li>Intégration matérielle et logicielle entre <strong>Raspberry Pi 4 Model B</strong> et <strong>Arduino Mega 2560</strong>.</li>
+              <li>Pilotage de capteurs et actionneurs : capteurs ultrason HC-SR04, capteurs magnétiques PS-3150, module audio DFPlayer Mini, bandeaux LED WS2812B, relais et serrures électromagnétiques 12V.</li>
+            </ul>
+            <p class="tech-line">
+              <span>C++ (POO)</span> · <span>Raspberry Pi&nbsp;4</span> · <span>Arduino Mega&nbsp;2560</span> · <span>Linux</span> · <span>SysML</span> · <span>Électronique embarquée</span>
+            </p>
+          </article>
+
+          <article class="featured-project">
+            <div class="project-top">
+              <span class="project-kicker">En continu · Projet personnel</span>
+              <span class="project-status">Auto-hébergé</span>
+            </div>
+            <h3>Homelab &amp; NAS auto-hébergé</h3>
+            <p>
+              Conception et administration d'une infrastructure personnelle à domicile pour pratiquer la virtualisation, le stockage et le durcissement réseau en conditions réelles.
+            </p>
+            <ul class="detail-list">
+              <li><strong>Virtualisation :</strong> serveur <strong>Proxmox VE</strong> sécurisé avec authentification 2FA, hébergeant des services domotiques sous Home Assistant.</li>
+              <li><strong>Stockage &amp; accès privé :</strong> NAS maison déployé sur un PC recyclé sous <strong>OpenMediaVault</strong>, partage de fichiers conteneurisé sous <strong>Docker</strong> (FileBrowser) et accès distant privé chiffré via <strong>Tailscale</strong>.</li>
+            </ul>
+            <p class="tech-line">
+              <span>Proxmox&nbsp;VE</span> · <span>OpenMediaVault</span> · <span>Docker</span> · <span>Tailscale</span> · <span>Debian / Ubuntu&nbsp;Server</span> · <span>Sécurité réseau</span>
+            </p>
+          </article>
+        </div>
+
+        <!-- Niveau 2 : Index technique structuré -->
+        <div class="project-index" aria-label="Autres projets techniques">
+          <article class="index-row">
+            <div class="index-meta">
+              <span class="index-year">2026</span>
+              <span class="index-context">Bachelor ASRC · ÉSN 81</span>
+            </div>
+            <div class="index-content">
+              <div class="index-title-bar">
+                <h3>Scanner réseau TCP en Python &amp; Labs ASRC</h3>
+                <a class="repo-link" href="https://github.com/FocheFR/tp-python-reseau" target="_blank" rel="noopener noreferrer">
+                  FocheFR/tp-python-reseau <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <p>
+                Développement d'un scanner de ports TCP en Python (<code>scan.py</code>) accompagné de sa documentation technique et d'un rapport structuré, complété par des travaux pratiques d'administration systèmes/réseaux et d'Infrastructure as Code (<code>iac</code>).
+              </p>
+              <p class="tech-line">Python · Sockets / TCP · Linux · Git · Infrastructure as Code</p>
+            </div>
+          </article>
+
+          <article class="index-row">
+            <div class="index-meta">
+              <span class="index-year">2026</span>
+              <span class="index-context">Open source · GitHub</span>
+            </div>
+            <div class="index-content">
+              <div class="index-title-bar">
+                <h3>Boîte à outils Windows &amp; Réseau</h3>
+                <a class="repo-link" href="https://github.com/FocheFR" target="_blank" rel="noopener noreferrer">
+                  github.com/FocheFR <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <p>
+                Utilitaires développés pour automatiser l'administration poste de travail et le diagnostic réseau : <code>mini-fetch-powershell</code> et <code>win11-system-cleaner</code> (information système et nettoyage Windows 11), installeur graphique <strong>Winget</strong> (GUI) et balayeur réseau Python multi-threadé (ping sweeper de sous-réseau).
+              </p>
+              <p class="tech-line">PowerShell · Python · Windows 11 · Réseau IP</p>
+            </div>
+          </article>
+
+          <article class="index-row">
+            <div class="index-meta">
+              <span class="index-year">2024</span>
+              <span class="index-context">Terminale STI2D SIN</span>
+            </div>
+            <div class="index-content">
+              <div class="index-title-bar">
+                <h3>Robot de surveillance pilotable</h3>
+              </div>
+              <p>
+                Conception en équipe d'un robot mobile sur châssis métallique <strong>VEX</strong> (à chenilles et prototype sur roues), doté d'une caméra IP embarquée pour effectuer des rondes dans la cour du lycée. Programmation Arduino (<code>.ino</code>) du contrôle indépendant des 4 moteurs VEX (<code>vexMotor.h</code> : avant, arrière, arrêt, rotation sur place à 90° gauche/droite), liaison Bluetooth via module <strong>HC-05</strong> (<code>SoftwareSerial</code>) et pilotage à distance via une application mobile <strong>MIT App Inventor</strong>.
+              </p>
+              <p class="tech-line">Arduino (C++) · VEX Robotics · Bluetooth HC-05 · MIT App Inventor · Électronique</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Niveau 3 : Engagement & Communication (sans iframe lourde) -->
+        <aside class="engagement-callout" aria-labelledby="engagement-title">
+          <div class="engagement-copy">
+            <p class="project-kicker">2024 · Engagement &amp; Communication · UPVD</p>
+            <h3 id="engagement-title">Vlog « Les Cordées de la Réussite » — Université de Perpignan</h3>
+            <p>
+              En Terminale STI2D SIN, participation face caméra à l'épisode <em>VLOG – S3-E1 : Être lycéen en STI2D au lycée Charles Renouvier de Prades</em> (chaîne officielle de l'Université de Perpignan Via Domitia) pour présenter la filière et ses projets concrets aux futurs élèves.
+            </p>
+          </div>
+          <div class="engagement-action">
+            <a
+              class="btn btn-secondary"
+              href="https://www.youtube.com/watch?v=ZV8p3ATIpuo"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Regarder sur YouTube
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 03. Compétences techniques -->
+    <section class="section" id="competences" aria-labelledby="competences-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index" aria-hidden="true">03</span>
+          <h2 id="competences-title">Compétences techniques</h2>
+        </header>
+
+        <dl class="skills-matrix">
+          <div class="skill-row">
+            <dt>Systèmes</dt>
+            <dd>Linux (Debian, Ubuntu Server, Arch Linux / CachyOS, Linux Mint, Raspberry Pi OS), Windows 11, Windows Server 2025</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Virtualisation &amp; Conteneurs</dt>
+            <dd>Proxmox VE, VirtualBox, Docker, Docker Compose</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Réseaux &amp; Supervision</dt>
+            <dd>VLANs, diagnostic câblage (LinkRunner AT 2000, T568B), SSH, Tailscale, téléphonie IP/DECT (Alcatel-Lucent / OmniVista), Prometheus, Node Exporter, Grafana</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Cybersécurité</dt>
+            <dd>Bonnes pratiques ANSSI (SecNumacadémie), déploiement CISO Assistant, durcissement et authentification 2FA en homelab</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Développement &amp; Scripts</dt>
+            <dd>C++ (POO &amp; embarqué), Python, PowerShell, HTML/CSS, bases de données (PostgreSQL, MySQL, MongoDB), Git / GitHub</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Matériel &amp; DIY</dt>
+            <dd>Montage et dépannage PC et consoles, électronique embarquée (Raspberry Pi, Arduino, ESP32)</dd>
+          </div>
+        </dl>
+
+        <div class="skills-complement">
+          <div>
+            <span class="complement-label">Langues</span>
+            <p>Anglais technique — niveau B1</p>
+          </div>
+          <div>
+            <span class="complement-label">Savoir-être</span>
+            <p>Résolution de problèmes · Travail en équipe · Autonomie&nbsp;&amp;&nbsp;Rigueur</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Formation & Certifications -->
+    <section class="section" id="parcours" aria-labelledby="parcours-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index" aria-hidden="true">04</span>
+          <h2 id="parcours-title">Formation &amp; Certifications</h2>
+        </header>
+
+        <div class="education-grid">
+          <div class="edu-column">
+            <h3 class="sub-heading">Parcours académique</h3>
+            <ol class="edu-timeline">
+              <li>
+                <span class="edu-date">Depuis sept. 2026</span>
+                <h4>Bachelor / Titre RNCP ASRC — Administrateur Systèmes, Réseaux et Cybersécurité</h4>
+                <p class="edu-school">ÉSN 81 — Castres (Tarn)</p>
+                <p class="edu-detail">Objectif à terme : poursuivre jusqu'au Bac+5 (type Master Expert Réseaux, Infrastructures et Sécurité).</p>
+              </li>
+              <li>
+                <span class="edu-date">Juin 2026</span>
+                <h4>BTS CIEL — Option A : Informatique et Réseaux</h4>
+                <p class="edu-school">Lycée Polyvalent Pablo Picasso — Perpignan</p>
+                <p class="edu-detail">Cybersécurité, Informatique et réseaux, Électronique.</p>
+              </li>
+              <li>
+                <span class="edu-date">2024</span>
+                <h4>Baccalauréat STI2D — Systèmes d'Information et Numérique (SIN)</h4>
+                <p class="edu-school">Lycée Charles Renouvier — Prades</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="cert-column">
+            <h3 class="sub-heading">Certifications &amp; Distinctions</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-year">2025</span>
+                <span>MOOC SecNumacadémie (ANSSI)</span>
+              </li>
+              <li>
+                <span class="cert-year">2025</span>
+                <span>Certification Pix</span>
+              </li>
+              <li>
+                <span class="cert-year">2024</span>
+                <span>Engagement « Les Cordées de la Réussite »</span>
+              </li>
+              <li>
+                <span class="cert-year">2022</span>
+                <span>Diplôme d'honneur au Concours National de la Résistance et de la Déportation (CNRD)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. À propos -->
+    <section class="section" id="a-propos" aria-labelledby="apropos-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index" aria-hidden="true">05</span>
+          <h2 id="apropos-title">À propos</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              J'ai 20 ans, je suis originaire de Vinça près de Perpignan (66) et installé à Castres (81) pour mon Bachelor ASRC. J'aborde l'informatique par le concret : démonter, comprendre comment fonctionnent les équipements, auto-héberger mes services et intervenir sur du matériel réel plutôt que de rester uniquement sur la théorie.
+            </p>
+            <p>
+              Cette curiosité terrain se prolonge dans ma veille régulière en cybersécurité et autour des outils open source, ainsi que dans la gestion quotidienne de mon homelab.
+            </p>
+          </div>
+
+          <dl class="interests-list">
+            <div class="interest-item">
+              <dt>Randonnée en bivouac</dt>
+              <dd>Sorties en montagne dans les Pyrénées-Orientales (Pic du Canigou, Réserve et Lacs de Nohèdes).</dd>
+            </div>
+            <div class="interest-item">
+              <dt>Tir sportif</dt>
+              <dd>Discipline exigeant calme, précision et maîtrise technique.</dd>
+            </div>
+            <div class="interest-item">
+              <dt>Sport &amp; Musculation</dt>
+              <dd>Entraînement régulier (Fitness Park).</dd>
+            </div>
+            <div class="interest-item">
+              <dt>Entourage &amp; Cause animale</dt>
+              <dd>Attaché aux moments partagés avec ma famille et mes amis, ainsi qu'à la cause animale.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. Contact -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index" aria-hidden="true">06</span>
+          <h2 id="contact-title">Contact</h2>
+        </header>
+
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <h3>Disponible pour échanger sur une alternance ou un stage</h3>
+            <p>
+              Ouvert à tout échange pour une <strong>alternance d'un an</strong> en Bachelor ASRC ou un <strong>stage complémentaire non rémunéré de 5&nbsp;semaines</strong>. Titulaire du permis&nbsp;B et véhiculé, je suis mobile en Occitanie&nbsp;: Castres, Albi, Toulouse, Perpignan et Prades.
+            </p>
+          </div>
+
+          <div class="contact-direct">
+            <div class="email-block">
+              <span class="complement-label">Adresse professionnelle</span>
+              <a class="email-link" href="mailto:valentinparent.pro@orange.fr">valentinparent.pro@orange.fr</a>
+              <div class="email-actions">
+                <button type="button" class="btn btn-secondary btn-small" id="copy-email" data-email="valentinparent.pro@orange.fr">
+                  Copier l'adresse
+                </button>
+                <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="contact-links">
+              <a href="assets/CV-Valentin-Parent.pdf" download="CV-Valentin-Parent.pdf">Télécharger le CV (PDF)</a>
+              <a href="https://www.linkedin.com/in/valentin-parent-it/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://github.com/FocheFR" target="_blank" rel="noopener noreferrer">GitHub (FocheFR) ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Valentin Parent — Systèmes, Réseaux &amp; Cybersécurité · Castres &amp; Occitanie</p>
+      <a class="back-top" href="#top">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
