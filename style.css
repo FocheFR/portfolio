@@ -130,8 +130,9 @@ code {
   background-color: var(--accent);
   color: var(--on-accent);
   text-decoration: none;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.875rem;
+  font-weight: 600;
   border-radius: var(--radius);
 }
 
@@ -228,8 +229,9 @@ code {
   gap: 7px;
   min-height: 36px;
   padding: 6px 12px;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 500;
   color: var(--ink);
   background-color: transparent;
   border: 1px solid var(--border-strong);
@@ -403,8 +405,9 @@ code {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 24px;
-  font-family: var(--font-mono);
-  font-size: 0.86rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
 }
 
 .hero-links a {
@@ -547,12 +550,14 @@ code {
 
 .exp-meta {
   min-width: 0;
-  font-family: var(--font-mono);
-  font-size: 0.84rem;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
   line-height: 1.5;
 }
 
 .exp-date {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
   color: var(--ink);
   font-weight: 500;
 }
@@ -589,6 +594,12 @@ code {
   padding: 2px 8px;
   border-radius: var(--radius);
   white-space: nowrap;
+}
+
+.meta-tag--upcoming {
+  color: var(--accent);
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
 }
 
 .exp-context {
@@ -726,11 +737,13 @@ code {
   display: flex;
   flex-direction: column;
   gap: 3px;
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
 }
 
 .index-year {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
   color: var(--ink);
   font-weight: 500;
 }
@@ -1040,11 +1053,21 @@ code {
 
 .email-link {
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 1.02rem;
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
   overflow-wrap: anywhere;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
+}
+
+.email-link:hover {
+  text-decoration-color: var(--accent);
 }
 
 .email-actions {
@@ -1055,8 +1078,9 @@ code {
 }
 
 .copy-feedback {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
   color: var(--accent);
   min-height: 1.2em;
 }
@@ -1064,11 +1088,21 @@ code {
 .contact-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 20px;
+  gap: 10px 22px;
   padding-top: 16px;
   border-top: 1px solid var(--border);
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.contact-links a {
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+}
+
+.contact-links a:hover {
+  text-decoration-color: var(--accent);
 }
 
 .site-footer {
@@ -1087,8 +1121,9 @@ code {
 }
 
 .back-top {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 500;
   color: var(--ink-muted);
   text-decoration: none;
 }
@@ -1187,6 +1222,14 @@ code {
   .hero-kicker {
     margin-bottom: 12px;
     font-size: 0.74rem;
+  }
+
+  .kicker-sep--wrap {
+    display: none;
+  }
+
+  .kicker-item--break {
+    flex-basis: 100%;
   }
 
   .hero-role {
