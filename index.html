@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7F6F2" id="meta-theme-color">
   <title>Valentin Parent — Systèmes, Réseaux &amp; Cybersécurité</title>
   <meta name="description" content="Portfolio de Valentin Parent (FocheFR), étudiant en Bachelor Administrateur Systèmes, Réseaux et Cybersécurité à l'ÉSN 81 (Castres). Administration Linux, Proxmox, réseau terrain et supervision. Recherche alternance ou stage de 5 semaines en Occitanie.">
   <meta name="author" content="Valentin Parent">
@@ -21,12 +23,32 @@
 
   <script>
     (function () {
+      var saved = null;
       try {
-        if (localStorage.getItem('vp-theme') === 'dark') {
-          document.documentElement.setAttribute('data-theme', 'dark');
-        }
+        saved = localStorage.getItem('vp-theme');
       } catch (e) {
-        /* localStorage indisponible : thème clair conservé par défaut */
+        /* localStorage indisponible */
+      }
+      var prefersDark = false;
+      try {
+        prefersDark =
+          Boolean(window.matchMedia) &&
+          window.matchMedia('(prefers-color-scheme: dark)').matches;
+      } catch (e) {
+        prefersDark = false;
+      }
+      var isDark = saved === 'dark' || (saved !== 'light' && prefersDark);
+      var root = document.documentElement;
+      if (isDark) {
+        root.setAttribute('data-theme', 'dark');
+        root.style.colorScheme = 'dark';
+      } else {
+        root.setAttribute('data-theme', 'light');
+        root.style.colorScheme = 'light';
+      }
+      var metaTheme = document.getElementById('meta-theme-color');
+      if (metaTheme) {
+        metaTheme.setAttribute('content', isDark ? '#101318' : '#F7F6F2');
       }
     })();
   </script>
@@ -105,8 +127,10 @@
             <span class="kicker-item kicker-item--break">Alternance ou stage 5&nbsp;semaines</span>
           </p>
 
-          <h1 id="hero-title">Valentin Parent</h1>
-          <p class="hero-role">Étudiant Bachelor ASRC — Systèmes, Réseaux &amp; Cybersécurité</p>
+          <div class="hero-heading">
+            <h1 id="hero-title">Valentin Parent</h1>
+            <p class="hero-role">Étudiant Bachelor ASRC — Systèmes, Réseaux &amp; Cybersécurité</p>
+          </div>
 
           <p class="hero-lead">
             Diplômé d'un BTS CIEL (option Informatique et Réseaux) et étudiant en Bachelor Administrateur Systèmes, Réseaux et Cybersécurité à l'ÉSN 81 de Castres, j'interviens sur l'administration Linux, la virtualisation Proxmox, le réseau terrain et la supervision d'infrastructures. Je recherche en priorité une <strong>alternance d'un an</strong> en Occitanie — ou un <strong>stage non rémunéré de 5&nbsp;semaines</strong> en complément de celui déjà prévu au printemps&nbsp;2027.

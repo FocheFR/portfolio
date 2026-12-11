@@ -2,17 +2,41 @@
 
 (function () {
   var STORAGE_KEY = 'vp-theme';
+  var THEME_COLOR_LIGHT = '#F7F6F2';
+  var THEME_COLOR_DARK = '#101318';
+
   var root = document.documentElement;
   var themeToggle = document.getElementById('theme-toggle');
   var themeLabel = themeToggle ? themeToggle.querySelector('.theme-toggle-label') : null;
+  var metaThemeColor = document.getElementById('meta-theme-color');
+
+  function getSavedTheme() {
+    try {
+      var val = localStorage.getItem(STORAGE_KEY);
+      return val === 'dark' || val === 'light' ? val : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function getSystemTheme() {
+    try {
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark'
+        : 'light';
+    } catch (e) {
+      return 'light';
+    }
+  }
 
   function applyTheme(theme, persist) {
     var isDark = theme === 'dark';
 
-    if (isDark) {
-      root.setAttribute('data-theme', 'dark');
-    } else {
-      root.removeAttribute('data-theme');
+    root.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    root.style.colorScheme = isDark ? 'dark' : 'light';
+
+    if (metaThemeColor) {
+      metaThemeColor.setAttribute('content', isDark ? THEME_COLOR_DARK : THEME_COLOR_LIGHT);
     }
 
     if (themeToggle) {
@@ -36,14 +60,39 @@
     }
   }
 
-  /* Synchronise l'état initial du bouton (thème clair par défaut) */
-  applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);
+  /* Synchronise l'état initial : choix manuel enregistré, sinon préférence système */
+  var savedChoice = getSavedTheme();
+  var initialTheme =
+    savedChoice || (root.getAttribute('data-theme') === 'dark' ? 'dark' : getSystemTheme());
+  applyTheme(initialTheme, false);
 
   if (themeToggle) {
     themeToggle.addEventListener('click', function () {
       var nextTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(nextTheme, true);
     });
+  }
+
+  /* Suit dynamiquement le changement de thème OS tant qu'aucun choix manuel n'est forcé */
+  try {
+    var darkMediaQuery = window.matchMedia
+      ? window.matchMedia('(prefers-color-scheme: dark)')
+      : null;
+    var handleSystemThemeChange = function (event) {
+      if (!getSavedTheme()) {
+        applyTheme(event.matches ? 'dark' : 'light', false);
+      }
+    };
+
+    if (darkMediaQuery) {
+      if (typeof darkMediaQuery.addEventListener === 'function') {
+        darkMediaQuery.addEventListener('change', handleSystemThemeChange);
+      } else if (typeof darkMediaQuery.addListener === 'function') {
+        darkMediaQuery.addListener(handleSystemThemeChange);
+      }
+    }
+  } catch (e) {
+    /* matchMedia non supporté */
   }
 
   /* Menu mobile */
